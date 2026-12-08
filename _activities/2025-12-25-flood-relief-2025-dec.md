@@ -10,5 +10,5 @@ outcome: "120 families in waterlogged areas received essential groceries, easing
 summary: "Delivering groceries and hope to 120 rain-affected families."
 cover:
 updates:
-where: "Bojaraja Nagar, North Chennai"
+location: "Bojaraja Nagar, North Chennai"
 ---
