@@ -10,5 +10,6 @@ outcome: "Sponsored school fees for 25 students, Classes II–XII"
 summary: "Paying Full or Partial School Fees for Underprivileged Kids"
 cover:
 updates:
+location: "Tamil Nadu & Karnataka"
 ---
 

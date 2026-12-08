@@ -4,7 +4,7 @@ category: Tuition centre support
 status: Ongoing
 date: 2022-08-01
 end_date:
-location: "Chennai"
+location: "North Chennai"
 lead: 
 beneficiaries: 120
 amount_spent: 

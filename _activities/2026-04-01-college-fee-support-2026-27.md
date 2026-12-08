@@ -10,5 +10,6 @@ outcome: "Sponsored college fees for students"
 summary: "Paying Full or Partial College Fees for Underprivileged Kids"
 cover:
 updates:
+location: "Tamil Nadu & Karnataka"
 ---
 
