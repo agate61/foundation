@@ -2,7 +2,7 @@
 title: Support us
 ---
 
-Every rupee we receive goes towards a student's fees, supplies, a tuition centre or a medical emergency. You can see exactly where the money went on our [Transparency](/transparency/) page.
+Every rupee we receive goes towards a student's fees, supplies, a tuition centre or a medical emergency.
 
 ## Donate
 
